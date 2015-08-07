@@ -13,6 +13,9 @@ Here's a quick list of the most useful pages:
 **Usage**
 * Installation
 * Basic Setup
+* Configuration Options
 
 **For Developers:**
-* Hi
+* Events
+* Creating Your Own Plugins & Behaviors
+* Gulp Development
