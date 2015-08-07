@@ -5,17 +5,21 @@ The wiki contains all kinds of documentation about Bee3D Slider, and is also the
 Here's a quick list of the most useful pages:
 
 **General:**
-* [Roadmap]()
-* [Planned Features]()
-* [Known Bugs]()
-* [Changelog]()
+* [Roadmap](https://github.com/lukeed/bee3d/wiki/Roadmap)
+* [Planned Features](https://github.com/lukeed/bee3d/wiki/Planned-Features)
+* [Known Bugs](https://github.com/lukeed/bee3d/wiki/Known-Bugs)
+* [Changelog](https://github.com/lukeed/bee3d/wiki/Changelog)
 
-**Usage**
-* Installation
-* Basic Setup
-* Configuration Options
+**Usage:**
+* [Installation](https://github.com/lukeed/bee3d/wiki/Installation)
+* [Basic Setup](https://github.com/lukeed/bee3d/wiki/Basic-Setup)
+* [Configuration Options](https://github.com/lukeed/bee3d/wiki/Configuration-Options)
+
+**Advanced:**
+* [Events](https://github.com/lukeed/bee3d/wiki/Events)
+* [Creating Custom Plugins & Behaviors](https://github.com/lukeed/bee3d/wiki/Creating-Plugins)
 
 **For Developers:**
-* Events
-* Creating Your Own Plugins & Behaviors
-* Gulp Development
+* [Dev Machine Setup](https://github.com/lukeed/bee3d/wiki/Dev-Machine-Setup)
+* [Gulp Development](https://github.com/lukeed/bee3d/wiki/Gulp-Development)
+* [Gulp Tasks](https://github.com/lukeed/bee3d/wiki/Gulp-Development#tasks)
