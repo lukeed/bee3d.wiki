@@ -18,7 +18,22 @@ Here's a quick list of the most useful pages:
   * [Basic Javascript](https://github.com/lukeed/bee3d/wiki/Getting-Started#basic-javascript)
   * [Usage](https://github.com/lukeed/bee3d/wiki/Getting-Started#usage)
 * [Options](https://github.com/lukeed/bee3d/wiki/Options)
+  * [Basic](https://github.com/lukeed/bee3d/wiki/Options#basic-options)
+  * [Listeners](https://github.com/lukeed/bee3d/wiki/Options#listeners)
+  * [Navigation](https://github.com/lukeed/bee3d/wiki/Options#navigation)
+  * [AJAX](https://github.com/lukeed/bee3d/wiki/Options#ajax)
+  * [Autoplay](https://github.com/lukeed/bee3d/wiki/Options#autoplay)
+  * [Loop](https://github.com/lukeed/bee3d/wiki/Options#loop)
+  * [Sync](https://github.com/lukeed/bee3d/wiki/Options#sync)
+  * [Parallax](https://github.com/lukeed/bee3d/wiki/Options#parallax)
+  * [Shadows](https://github.com/lukeed/bee3d/wiki/Options#shadows)
+  * [Callbacks](https://github.com/lukeed/bee3d/wiki/Options#callbacks)
+
+** Features: **
+* [AJAX](https://github.com/lukeed/bee3d/wiki/AJAX)
+* [Navigation](https://github.com/lukeed/bee3d/wiki/Navigation)
 * [Parallax](https://github.com/lukeed/bee3d/wiki/Parallax)
+* [Synchronization](https://github.com/lukeed/bee3d/wiki/Synchronization)
 
 **Advanced:**
 * [Events](https://github.com/lukeed/bee3d/wiki/Events)
