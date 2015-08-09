@@ -54,7 +54,7 @@ slider.el.on('activate', function(event) {
 
   if (event.index == maxSlides) {
     // showing the last slide, send custom data
-    slider.el.fire('lastSlide, {
+    slider.el.fire('lastSlide', {
       message: 'We are on last slide!'
     });
   }
