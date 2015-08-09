@@ -25,5 +25,6 @@ Here's a quick list of the most useful pages:
 
 **For Developers:**
 * [Dev Machine Setup](https://github.com/lukeed/bee3d/wiki/Dev-Machine-Setup)
-* [Gulp Development](https://github.com/lukeed/bee3d/wiki/Gulp-Development)
-* [Gulp Tasks](https://github.com/lukeed/bee3d/wiki/Gulp-Development#tasks)
+* [Bee3D Development](https://github.com/lukeed/bee3d/wiki/Bee3D-Development)
+  * [Gulp](https://github.com/lukeed/bee3d/wiki/Bee3D-Development#gulp)
+  * [Gulp Tasks](https://github.com/lukeed/bee3d/wiki/Bee3D-Development#gulp-tasks)
