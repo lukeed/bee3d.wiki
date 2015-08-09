@@ -96,9 +96,10 @@ All options below are wrapped in a `sync` object
 ### Parallax
 
 If the slider is to use parallax effects.
-*Note: See the [Parallax](https://github.com/lukeed/bee3d/wiki/Feature:-Parallax) documentation if enabling parallax.*
 
 All options below are wrapped in a `parallax` object
+
+*Note: See the [Parallax](https://github.com/lukeed/bee3d/wiki/Feature:-Parallax) documentation if enabling parallax.*
 
 | Option | Type | Default | Description |
 | ------ | ---- | ------- | ----------- |
