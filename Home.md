@@ -30,10 +30,10 @@ Here's a quick list of the most useful pages:
   * [Callbacks](https://github.com/lukeed/bee3d/wiki/Options#callbacks)
 
 **Features:**
-* [AJAX](https://github.com/lukeed/bee3d/wiki/AJAX)
-* [Navigation](https://github.com/lukeed/bee3d/wiki/Navigation)
-* [Parallax](https://github.com/lukeed/bee3d/wiki/Parallax)
-* [Synchronization](https://github.com/lukeed/bee3d/wiki/Synchronization)
+* [AJAX](https://github.com/lukeed/bee3d/wiki/Feature:-AJAX)
+* [Navigation](https://github.com/lukeed/bee3d/wiki/Feature:-Navigation)
+* [Parallax](https://github.com/lukeed/bee3d/wiki/Feature:-Parallax)
+* [Synchronization](https://github.com/lukeed/bee3d/wiki/Feature:-Synchronization)
 
 **Advanced:**
 * [Events](https://github.com/lukeed/bee3d/wiki/Events)
