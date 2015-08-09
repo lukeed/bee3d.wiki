@@ -13,7 +13,7 @@ Here's a quick list of the most useful pages:
 **Usage:**
 * [Installation](https://github.com/lukeed/bee3d/wiki/Installation)
 * [Basic Setup](https://github.com/lukeed/bee3d/wiki/Basic-Setup)
-* [Configuration Options](https://github.com/lukeed/bee3d/wiki/Configuration-Options)
+* [Options](https://github.com/lukeed/bee3d/wiki/Options)
 
 **Advanced:**
 * [Events](https://github.com/lukeed/bee3d/wiki/Events)
@@ -24,7 +24,8 @@ Here's a quick list of the most useful pages:
   * [Custom Event Data](https://github.com/lukeed/bee3d/wiki/Commands#custom-event-data)
 
 **For Developers:**
-* [Dev Machine Setup](https://github.com/lukeed/bee3d/wiki/Dev-Machine-Setup)
-* [Bee3D Development](https://github.com/lukeed/bee3d/wiki/Bee3D-Development)
-  * [Gulp](https://github.com/lukeed/bee3d/wiki/Bee3D-Development#gulp)
-  * [Gulp Tasks](https://github.com/lukeed/bee3d/wiki/Bee3D-Development#gulp-tasks)
+* [Development](https://github.com/lukeed/bee3d/wiki/Development)
+  * [Requirements](https://github.com/lukeed/bee3d/wiki/Development#requirements)
+  * [Preparation](https://github.com/lukeed/bee3d/wiki/Development#preparation)
+  * [Gulp Tasks](https://github.com/lukeed/bee3d/wiki/Development#gulp-tasks)
+  * [Gulp Usage](https://github.com/lukeed/bee3d/wiki/Development#gulp-usage)
