@@ -1,3 +1,5 @@
+## Configuration 
+
 The Bee3D configuration options. These are passed in as the second parameter to the `Bee3D()` function. Check out the [example](#example) below for more.
 
 ### Basic Options
@@ -63,7 +65,7 @@ All options below are wrapped in a `ajax` object
 | path | string | null | URL to query |
 | when | integer | 2 | when to make the request? eg: 2nd to last slide |
 | maxFetches | integer | null | max # of times to query this path/URL <br>null == infinite fetches
-| constructor | function | fn(data){} | function callback to build new slides with data's contents |
+| constructor | function | fn(data){} | function callback to build each new slide with data's contents |
 
 
 ### Autoplay
@@ -90,42 +92,86 @@ All options below are wrapped in a `loop` object
 | enabled | boolean | false | loop back to start? |
 | continuous | boolean | false | continuous loop effect? |
 | offset | integer | 2 | # of slides to offset to make loop seem infinite<br>may be different for each effect |
-  sync: {
-    enabled: false,
-    targets: []
+
+### Sync
+
+If the slider is to sync its active index with other sliders.
+
+All options below are wrapped in a `sync` object
+
+| Option | Type | Default | Description |
+| ------ | ---- | ------- | ----------- |
+| enabled | boolean | false | use sync? |
+| targets | array | null | Array of slider variable names (strings) that this slider should **broadcast to** |
+
+
+### Parallax
+
+If the slider is to use parallax effects.
+*Note: See the [Parallax](https://github.com/lukeed/bee3d/wiki/Parallax) documentation if enabling parallax.*
+
+All options below are wrapped in a `parallax` object
+
+| Option | Type | Default | Description |
+| ------ | ---- | ------- | ----------- |
+| enabled | boolean | false | use parallax effect? |
+| className | string | 'bee3D--parallax' | class name to add, used for CSS only |
+| friction | decimal | 0.7 | data-depth attribute |
+| settings | object | -- | See [Parallax documentation](https://github.com/wagerfield/parallax#behaviours) for more. |
+
+### Shadows
+
+If the slider is to add shadows to its slides.
+
+All options below are wrapped in a `shadows` object
+
+| Option | Type | Default | Description |
+| ------ | ---- | ------- | ----------- |
+| enabled | boolean | false | cast shadows under slides? |
+| template | HTML String | `'<div class="bee3D--shadow-wrapper"><div class="bee3D--shadow"><span></span></div></div>'` | HTML to be appended to each slide |
+
+
+### Callbacks
+
+Optional callbacks you may plug in to.
+
+| Option | Type | Default | Description |
+| ------ | ---- | ------- | ----------- |
+| onInit | function | null | when slider initializes |
+| onChange | function | null | when slider changes its active slide |
+| onDestroy | function | null | when slider is destroyed |
+
+
+## Example
+Example usage of how to configure a Bee3D slider.
+
+```javascript
+var el = document.getElementById('demo');
+
+var slider = new Bee3D(el, {
+  effect: 'spiral-right',
+  focus: 4,
+  listeners: {
+    keys: true,
+    touches: true
   },
-  parallax: {
-    // use parallax effect ?
-    enabled: false,
-    // class name to add
-    className: 'bee3D--parallax',
-    // data-depth
-    friction: 0.7,
-    // parallax library settings
-    settings: {
-      relativeInput: true,
-      clipRelativeInput: true,
-      calibrateX: true,
-      calibrateY: true,
-      scalarX: 4.0,
-      scalarY: 5.0,
-      frictionX: 0.1,
-      frictionY: 0.1
+  navigation: {
+    enabled: true
+  },
+  ajax: {
+    enabled: true,
+    path: '/api/posts',
+    constructor: function(data){
+      var slide = "<h1 class='demo-title'>" + data.title + "</h1>";
+      slide += "<p class='demo-summary'>" + data.summary + "</p>";
+      return slide;
     }
   },
-  shadows: {
-    // cast shadows under slides?
-    enabled: false,
-    // HTML to add
-    template: [
-      '<div class="bee3D--shadow-wrapper">',
-        '<div class="bee3D--shadow">',
-          '<span></span>',
-        '</div>',
-      '</div>'
-    ].join('')
+  parallax: {
+    enabled: true
   },
-  // callbacks
-  onInit: function() {},
-  onChange: function() {},
-  onDestroy: function() {}
+  onInit: function(){
+    alert("Slider Initialized!");
+  }
+});
+```
