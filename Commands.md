@@ -52,7 +52,7 @@ slider.el.on('slide', function(event) {
 
 ### Custom Event Data
 
-You may pass in optional event data using these [event commands](https://github.com/lukeed/bee3d/wiki/Events-Commands#event-commands). These commands may be passed optional event objects that are merged with the `event` object that the [event listeners](https://github.com/lukeed/bee3d/wiki/Events-Commands#command-listeners) will interpret.
+You may pass in optional event data using these [event commands](https://github.com/lukeed/bee3d/wiki/Commands#event-commands). These commands may be passed optional event objects that are merged with the `event` object that the [event listeners](https://github.com/lukeed/bee3d/wiki/Commands#command-listeners) will interpret.
 
 **Example Usage**
 
