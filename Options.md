@@ -96,7 +96,7 @@ All options below are wrapped in a `sync` object
 ### Parallax
 
 If the slider is to use parallax effects.
-*Note: See the [Parallax](https://github.com/lukeed/bee3d/wiki/Parallax) documentation if enabling parallax.*
+*Note: See the [Parallax](https://github.com/lukeed/bee3d/wiki/Feature:-Parallax) documentation if enabling parallax.*
 
 All options below are wrapped in a `parallax` object
 
@@ -105,7 +105,7 @@ All options below are wrapped in a `parallax` object
 | enabled | boolean | false | use parallax effect? |
 | className | string | 'bee3D--parallax' | class name to add, used for CSS only |
 | friction | decimal | 0.7 | data-depth attribute |
-| settings | object | -- | See [Parallax documentation](https://github.com/wagerfield/parallax#behaviours) for more. |
+| settings | object | -- | See the [Official Parallax Documentation](https://github.com/wagerfield/parallax#behaviours) for more. |
 
 ### Shadows
 
