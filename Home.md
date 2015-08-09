@@ -11,9 +11,14 @@ Here's a quick list of the most useful pages:
 * [Changelog](https://github.com/lukeed/bee3d/wiki/Changelog)
 
 **Usage:**
-* [Installation](https://github.com/lukeed/bee3d/wiki/Installation)
-* [Basic Setup](https://github.com/lukeed/bee3d/wiki/Basic-Setup)
+* [Getting Started](https://github.com/lukeed/bee3d/wiki/Getting-Started)
+  * [Dependencies](https://github.com/lukeed/bee3d/wiki/Getting-Started#dependencies)
+  * [Setup](https://github.com/lukeed/bee3d/wiki/Getting-Started#setup)
+  * [Basic Markup](https://github.com/lukeed/bee3d/wiki/Getting-Started#basic-markup)
+  * [Basic Javascript](https://github.com/lukeed/bee3d/wiki/Getting-Started#basic-javascript)
+  * [Usage](https://github.com/lukeed/bee3d/wiki/Getting-Started#usage)
 * [Options](https://github.com/lukeed/bee3d/wiki/Options)
+* [Parallax](https://github.com/lukeed/bee3d/wiki/Parallax)
 
 **Advanced:**
 * [Events](https://github.com/lukeed/bee3d/wiki/Events)
