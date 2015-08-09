@@ -30,9 +30,9 @@ All options below are wrapped in a `listeners` object
 
 If the slider is to use the navigation arrows. 
 
-*Note: You must include navigation markup in your HTML. See [documentation](https://github.com/lukeed/bee3d/wiki/Navigation) for more info.*
+All options below are wrapped in a `navigation` object.
 
-All options below are wrapped in a `navigation` object
+*Note: You must include navigation markup in your HTML.<br>See the [Navigation documentation](https://github.com/lukeed/bee3d/wiki/Feature:-Navigation) for more info.*
 
 | Option | Type | Default | Description |
 | ------ | ---- | ------- | ----------- |
@@ -45,7 +45,9 @@ All options below are wrapped in a `navigation` object
 
 If the slider is to make AJAX requests & dynamically add new slides
 
-All options below are wrapped in a `ajax` object
+All options below are wrapped in a `ajax` object.
+
+*Note: See the [AJAX documentation](https://github.com/lukeed/bee3d/wiki/Feature:-AJAX) for more information.*
 
 | Option | Type | Default | Description |
 | ------ | ---- | ------- | ----------- |
@@ -85,7 +87,9 @@ All options below are wrapped in a `loop` object
 
 If the slider is to sync its active index with other sliders.
 
-All options below are wrapped in a `sync` object
+All options below are wrapped in a `sync` object.
+
+*Note: See the [Synchronization documentation](https://github.com/lukeed/bee3d/wiki/Feature:-Synchronization) for more information.*
 
 | Option | Type | Default | Description |
 | ------ | ---- | ------- | ----------- |
@@ -99,7 +103,7 @@ If the slider is to use parallax effects.
 
 All options below are wrapped in a `parallax` object
 
-*Note: See the [Parallax](https://github.com/lukeed/bee3d/wiki/Feature:-Parallax) documentation if enabling parallax.*
+*Note: See the [Parallax documentation](https://github.com/lukeed/bee3d/wiki/Feature:-Parallax) if enabling parallax.*
 
 | Option | Type | Default | Description |
 | ------ | ---- | ------- | ----------- |
