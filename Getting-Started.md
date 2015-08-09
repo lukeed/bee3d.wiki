@@ -1,7 +1,7 @@
 ### Dependencies
 
 * [Classie](https://github.com/desandro/classie): Ensures that classes are added, toggled, and removed correctly on every browser, including the dreadful Internet Explorer.
-* [Parallax](http://matthew.wagerfield.com/parallax/): **(optional)** Reads mouse, swipe, or tilt interactions and converts those actions into movement "interactions". More information on using Parallax inside Bee3D can be found [here]().
+* [Parallax](http://matthew.wagerfield.com/parallax/): **(optional)** Reads mouse, swipe, or tilt interactions and converts those actions into movement "interactions". More information on using Parallax inside Bee3D can be found [here](https://github.com/lukeed/bee3d/wiki/Feature:-Parallax).
 
 ### Setup
 
