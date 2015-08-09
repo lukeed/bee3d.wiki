@@ -17,7 +17,11 @@ Here's a quick list of the most useful pages:
 
 **Advanced:**
 * [Events](https://github.com/lukeed/bee3d/wiki/Events)
-* [Creating Custom Plugins & Behaviors](https://github.com/lukeed/bee3d/wiki/Creating-Plugins)
+  * [Event Listeners](https://github.com/lukeed/bee3d/wiki/Events#event-listeners)
+  * [Custom Events](https://github.com/lukeed/bee3d/wiki/Events#custom-events)
+* [Commands](https://github.com/lukeed/bee3d/wiki/Commands)
+  * [Command Listeners](https://github.com/lukeed/bee3d/wiki/Commands#command-listeners)
+  * [Custom Event Data](https://github.com/lukeed/bee3d/wiki/Commands#custom-event-data)
 
 **For Developers:**
 * [Dev Machine Setup](https://github.com/lukeed/bee3d/wiki/Dev-Machine-Setup)
