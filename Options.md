@@ -29,7 +29,8 @@ All options below are wrapped in a `listeners` object
 ### Navigation
 
 If the slider is to use the navigation arrows. 
-*Note: You must include navigation markup in your HTML*
+
+*Note: You must include navigation markup in your HTML. See [documentation](https://github.com/lukeed/bee3d/wiki/Navigation) for more info.*
 
 All options below are wrapped in a `navigation` object
 
@@ -38,19 +39,6 @@ All options below are wrapped in a `navigation` object
 | enabled | boolean | false | to use or not to use |
 | next | string | '.bee3D--nav__next' | A unique selector for the **next** trigger. |
 | prev | string | '.bee3D--nav__prev' | A unique selector for the **prev** trigger. |
-
-**Navigation Markup:**
-Default navigation markup. Must be nested within the Bee3D slider parent.
-
-```html
-<article class="bee3D--parent">
-    <!-- Slides Markup Here -->
-
-    <!-- Navigation Arrows -->
-    <span class="bee3D--nav bee3D--nav__prev"></span>
-    <span class="bee3D--nav bee3D--nav__next"></span>
-</article>
-```
 
 
 ### AJAX
