@@ -5,9 +5,9 @@ The wiki contains all kinds of documentation about Bee3D Slider, and is also the
 Here's a quick list of the most useful pages:
 
 **General:**
-* [Roadmap](https://github.com/lukeed/bee3d/wiki/Roadmap)
-* [Planned Features](https://github.com/lukeed/bee3d/wiki/Planned-Features)
-* [Known Bugs](https://github.com/lukeed/bee3d/wiki/Known-Bugs)
+* [Roadmap](https://github.com/lukeed/bee3d/milestones)
+* [Planned Features](https://github.com/lukeed/bee3d/labels/enhancement)
+* [Known Bugs](https://github.com/lukeed/bee3d/labels/bug)
 * [Changelog](https://github.com/lukeed/bee3d/wiki/Changelog)
 
 **Usage:**
