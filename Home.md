@@ -29,7 +29,7 @@ Here's a quick list of the most useful pages:
   * [Shadows](https://github.com/lukeed/bee3d/wiki/Options#shadows)
   * [Callbacks](https://github.com/lukeed/bee3d/wiki/Options#callbacks)
 
-** Features: **
+**Features:**
 * [AJAX](https://github.com/lukeed/bee3d/wiki/AJAX)
 * [Navigation](https://github.com/lukeed/bee3d/wiki/Navigation)
 * [Parallax](https://github.com/lukeed/bee3d/wiki/Parallax)
