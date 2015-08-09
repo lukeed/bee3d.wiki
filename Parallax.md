@@ -18,7 +18,7 @@ Your Javascript asset links will now look like this:
 We can then turn it on insider our Bee3D slider instance, named `slider`:
 
 ```javascript
-var slider = new Bee3D('article', {
+var slider = new Bee3D(elem, {
   // ...
   parallax: {
     enabled: true
