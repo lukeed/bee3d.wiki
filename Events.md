@@ -44,7 +44,7 @@ Optionally, you may pass additional event data when firing your custom event. Th
 **Example Usage**
 
 ```javascript
-var maxSlides = slider.el.length;
+var maxSlides = slider.el.slides.length;
 
 slider.el.on('activate', function(event) {
   if (event.index == 2) {
