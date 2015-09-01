@@ -25,10 +25,10 @@ Bee3D must have HTML markup ready before it is initialized. It will use these el
 You may use whichever HTML tags you'd like; however, the following is a good start:
 
 ```html
-<div id="demo">
-  <section>Slide 1</section>
-  <section>Slide 2</section>
-  <section>Slide 3</section>
+<div id="demo" class="bee3D--parent">
+  <section class="bee3D--slide">Slide 1</section>
+  <section class="bee3D--slide">Slide 2</section>
+  <section class="bee3D--slide">Slide 3</section>
 </div>
 ```
 
@@ -61,10 +61,10 @@ Let's put it all together...
   <!-- Your Page Content... -->
  
   <!-- Bee3D Slider Markup -->
-  <div id="demo">
-    <section>Slide 1</section>
-    <section>Slide 2</section>
-    <section>Slide 3</section>
+  <div id="demo" class="bee3D--parent">
+    <section class="bee3D--slide">Slide 1</section>
+    <section class="bee3D--slide">Slide 2</section>
+    <section class="bee3D--slide">Slide 3</section>
   </div>
 	
 <!-- At bottom of page -->
