@@ -39,11 +39,13 @@ Generally, you want to assign each Bee3D slider to a variable so that you may in
 Here, we are assigning a slider to a variable named `slider`:
 
 ```javascript
-var el = document.getElementById('demo');
-var slider = new Bee3D(el, {
+var demo = document.getElementById('demo');
+
+var slider = new Bee3D(demo, {
   effect: 'concave',
   // ... more options here
-});```
+});
+```
 
 ### Usage
 
@@ -59,12 +61,10 @@ Let's put it all together...
   <!-- Your Page Content... -->
  
   <!-- Bee3D Slider Markup -->
-  <div id="wrapper">
-    <article>
-      <section>Slide 1</section>
-      <section>Slide 2</section>
-      <section>Slide 3</section>
-    </article>	
+  <div id="demo">
+    <section>Slide 1</section>
+    <section>Slide 2</section>
+    <section>Slide 3</section>
   </div>
 	
 <!-- At bottom of page -->
@@ -73,8 +73,9 @@ Let's put it all together...
  
 <!-- Now we create a new slider -->
 <script>
-  var slider = new Bee3D('article', {
-    wrapper: document.getElementById('wrapper'),
+  var demo = document.getElementById('demo');
+
+  var slider = new Bee3D(demo, {
     effect: 'concave',
     // ... more options here
   });
