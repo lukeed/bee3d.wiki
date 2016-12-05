@@ -1,3 +1,9 @@
+**2.2.0** - December 5, 2016
+* Switch build tools to Gulp
+* Include Rollup within tools
+  * decreases plugin from 12kb to 9kb !
+* Fix #7, allowing vertical touchscroll on mobile devices
+
 **2.0.0** - August 9, 2015
 * MAJOR Release!
 * **NEW!** Dynamically add slides via AJAX requested data
