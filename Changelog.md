@@ -3,6 +3,8 @@
 * Include Rollup within tools
   * decreases plugin from 12kb to 9kb !
 * Allow vertical touchscroll on mobile devices (fix [#7](https://github.com/lukeed/bee3d/issues/7))
+* Examples now reside within `dist/examples`
+  * used to be `dist`
 
 **2.0.0** - August 9, 2015
 * MAJOR Release!
