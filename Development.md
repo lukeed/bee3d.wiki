@@ -26,11 +26,6 @@ npm install
 
 With all dependencies in order, you may now begin running different tasks to develop or compile changes.
 
-**Default** -- build development files & recompile on file changes
-
-```bash
-npm run fly  
-```
 
 **Watch** -- build development files & start a server. Recompiles & refreshes server on file changes. Alias for `default` task.
 
