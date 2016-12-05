@@ -2,7 +2,7 @@
 * Switch build tools to Gulp
 * Include Rollup within tools
   * decreases plugin from 12kb to 9kb !
-* Fix #7, allowing vertical touchscroll on mobile devices
+* Allow vertical touchscroll on mobile devices (fix [#7](https://github.com/lukeed/bee3d/issues/7))
 
 **2.0.0** - August 9, 2015
 * MAJOR Release!
