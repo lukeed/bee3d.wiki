@@ -97,7 +97,7 @@ Let's put it all together...
 If you've followed the [above example](#usage) **without having introduced any custom css**, your page will be blank! Bee3D is still working!
 
 You **must** apply your own skin. 
-*(Note: The [demos](http://www.lukeed.com/demo/bee3D) utilize a demo skin, which can be found inside your downloaded package in the following location: `build/assets/css/demo.css`)*
+*(Note: The [demos](http://www.lukeed.com/demo/bee3D) utilize a demo skin, which can be found inside your downloaded package in the following location: `dist/assets/css/demo.css`)*
 
 To make the [above example](#usage) visible, let's add the following styles:
 ```css
@@ -167,6 +167,6 @@ Our **final** HTML now looks like this:
 
 Check out the **30+ examples** included inside your download package! Every [demo](http://www.lukeed.com/demo/bee3D) is included to help you get started.
 
-The examples can be found inside the `build/examples` directory of your package.
+The examples can be found inside the `dist/examples` directory of your package.
 
 For all other questions and/or issues, feel free to open an issue on the [support page](https://github.com/lukeed/bee3d/issues) and I'll help you as soon as I can :smile: 
